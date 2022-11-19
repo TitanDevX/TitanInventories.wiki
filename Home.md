@@ -31,7 +31,7 @@ dependencies {
 <dependency>
 	   <groupId>com.github.TitanDevX</groupId>
 	   <artifactId>TitanInventories</artifactId>
-	   <version>RELEASE</version>
+	   <version>LATEST</version>
 </dependency>
 ```
 
